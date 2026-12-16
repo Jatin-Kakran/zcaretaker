@@ -1,0 +1,6 @@
+{
+  "name": "ZCaretaker",
+  "description": "Your Property. Our Responsibility. Smart property care for NRIs, caretakers, and renters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
